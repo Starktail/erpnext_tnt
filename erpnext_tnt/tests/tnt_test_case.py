@@ -1,3 +1,4 @@
+import frappe
 from frappe.tests import IntegrationTestCase
 from requests.auth import HTTPBasicAuth
 
@@ -11,6 +12,7 @@ class TNTTestCase(IntegrationTestCase):
 
 	def setUp(self):
 		super().setUp()
+		frappe.cache.delete_keys("tnt_express_town|")
 		setup_tnt_settings()
 		self.tnt = FakeTNT()
 		self.enterContext(self.tnt.patch())
