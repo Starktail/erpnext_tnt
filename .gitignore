@@ -19,5 +19,9 @@ docs/.vitepress/cache
 # built artefacts
 erpnext_tnt/public/dist
 
+
+# Claude
+CLAUDE.md
+/specs/*
 .claude
 .agents
