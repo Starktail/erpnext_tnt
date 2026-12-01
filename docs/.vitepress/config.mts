@@ -25,7 +25,7 @@ export default defineConfig({
     ],
 
     editLink: {
-      pattern: 'https://github.com/Starktail/erpnext_tnt/edit/version-15/docs/:path'
+      pattern: 'https://github.com/Starktail/erpnext_tnt/edit/version-16/docs/:path'
     }
   },
   // Set metaChunk to avoid having window.__VP_HASH_MAP__ in the generated HTML, 

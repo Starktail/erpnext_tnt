@@ -12,7 +12,7 @@
 
 ### ERPNext TNT Integration
 
-![CI workflow](https://github.com/Starktail/erpnext_tnt/actions/workflows/ci.yml/badge.svg?branch=version-15)
+![CI workflow](https://github.com/Starktail/erpnext_tnt/actions/workflows/ci.yml/badge.svg?branch=version-16)
 
 [![codecov](https://codecov.io/github/Starktail/erpnext_tnt/graph/badge.svg?token=12QO3B73LJ)](https://codecov.io/github/Starktail/erpnext_tnt)
 

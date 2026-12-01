@@ -40,8 +40,8 @@ body:
     label: Environment and Versions
     description: |
       examples:
-        - **Frappe Version**: v15.88.0
-        - **ERPNext Version**: v15.88.0
+        - **Frappe Version**: v16.54.0
+        - **ERPNext Version**: v16.53.0
         - **ERPNext TNT Integration** (erpnext_tnt): v0.6.2
     value: |
         - Frappe Version: 
