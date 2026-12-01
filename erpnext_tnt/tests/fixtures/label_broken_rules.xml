@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<labelResponse>
+	<brokenRules key="CON1">
+		<errorCode>1003</errorCode>
+		<errorDescription>Consignment number is not the correct length.</errorDescription>
+	</brokenRules>
+</labelResponse>

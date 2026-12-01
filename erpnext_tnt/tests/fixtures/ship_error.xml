@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<document>
+	<PRINT />
+	<ERROR>
+		<CODE>301</CODE>
+		<DESCRIPTION>Receiver company name must be entered</DESCRIPTION>
+		<SOURCE>Consignment reference: SHIP-TEST</SOURCE>
+	</ERROR>
+</document>

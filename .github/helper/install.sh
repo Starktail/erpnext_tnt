@@ -43,11 +43,11 @@ sed -i 's/redis_socketio:/# redis_socketio:/g' Procfile
 # Get dependent apps
 
 bench get-app https://github.com/frappe/erpnext --branch $TEST_AGAINST_ERPNEXT_VERSION --resolve-deps
-bench get-app https://github.com/frappe/payments --branch version-15
+bench get-app https://github.com/frappe/payments --branch version-16
 
 
 bench get-app --overwrite erpnext_tnt "${GITHUB_WORKSPACE}"
-bench --verbose setup env --python python3.10
+bench --verbose setup env --python python3.14
 bench --verbose setup requirements --dev
 
 ~/frappe-bench/env/bin/python -m pip install --force-reinstall "setuptools==81.0.0"

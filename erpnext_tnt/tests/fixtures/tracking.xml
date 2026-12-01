@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TrackResponse>
+	<Consignment access="public">
+		<ConsignmentNumber>000003143</ConsignmentNumber>
+		<OriginDepot>MUC</OriginDepot>
+		<OriginDepotName>Munich</OriginDepotName>
+		<CollectionDate format="YYYYMMDD">20261201</CollectionDate>
+		<DeliveryTown>BERLIN</DeliveryTown>
+		<DeliveryDate format="YYYYMMDD">20261203</DeliveryDate>
+		<DeliveryTime format="HHMM">1015</DeliveryTime>
+		<Signatory>MUELLER</Signatory>
+		<SummaryCode>DEL</SummaryCode>
+		<PieceQuantity>1</PieceQuantity>
+	</Consignment>
+</TrackResponse>
