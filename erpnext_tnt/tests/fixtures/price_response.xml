@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document>
+	<priceResponse>
+		<ratedServices currency="EUR">
+			<ratedService>
+				<product>
+					<id>15N</id>
+					<productDesc>Express</productDesc>
+				</product>
+				<totalPrice>42.50</totalPrice>
+				<totalPriceExclVat>35.71</totalPriceExclVat>
+				<vatAmount>6.79</vatAmount>
+				<chargeElements>
+					<chargeElement>
+						<chargeItem>1</chargeItem>
+						<chargeCategory>BASE</chargeCategory>
+						<chargeCode>EXP</chargeCode>
+						<description>Express</description>
+						<chargeValue>30.00</chargeValue>
+						<vatIndicator>Y</vatIndicator>
+					</chargeElement>
+					<chargeElement>
+						<chargeItem>2</chargeItem>
+						<chargeCategory>SURCHARGE</chargeCategory>
+						<chargeCode>FS</chargeCode>
+						<description>Fuel Surcharge</description>
+						<chargeValue>5.71</chargeValue>
+						<vatIndicator>Y</vatIndicator>
+					</chargeElement>
+				</chargeElements>
+			</ratedService>
+			<ratedService>
+				<product>
+					<id>12N</id>
+					<productDesc>12:00 Express</productDesc>
+				</product>
+				<totalPrice>55.00</totalPrice>
+				<totalPriceExclVat>46.22</totalPriceExclVat>
+				<vatAmount>8.78</vatAmount>
+				<chargeElements>
+					<chargeElement>
+						<chargeItem>1</chargeItem>
+						<chargeCategory>BASE</chargeCategory>
+						<chargeCode>EXP12</chargeCode>
+						<description>12:00 Express</description>
+						<chargeValue>46.22</chargeValue>
+						<vatIndicator>Y</vatIndicator>
+					</chargeElement>
+				</chargeElements>
+			</ratedService>
+		</ratedServices>
+	</priceResponse>
+</document>
