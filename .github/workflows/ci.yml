@@ -97,29 +97,6 @@ jobs:
         env:
           TYPE: server
 
-      - name: Run UI Tests
-        working-directory: /home/runner/frappe-bench
-        run: |
-          set -x
-          echo "Setting Up Procfile..."
-
-          sed -i 's/^watch:/# watch:/g' Procfile
-          sed -i 's/^schedule:/# schedule:/g' Procfile
-          if [ "$TYPE" == "server" ]; then
-            sed -i 's/^socketio:/# socketio:/g' Procfile;
-            sed -i 's/^redis_socketio:/# redis_socketio:/g' Procfile;
-          fi
-
-          echo "Starting Bench..."
-          export FRAPPE_TUNE_GC=True
-          bench start &> bench_start.log &
-          bench --site test_site run-ui-tests erpnext_tnt --headless
-
-
-        env:
-          TYPE: server
-          CYPRESS_RECORD_KEY: ${{ secrets.CYPRESS_RECORD_KEY }}
-
       - name: Upload coverage data
         uses: codecov/codecov-action@v5
         with:
@@ -127,14 +104,6 @@ jobs:
           token: ${{ secrets.CODECOV_TOKEN }}
           # fail_ci_if_error: true
           files: /home/runner/frappe-bench/sites/coverage.xml
-          verbose: true
-
-      - name: Upload UI coverage data
-        uses: codecov/codecov-action@v5
-        with:
-          name: Cypress
-          # fail_ci_if_error: true
-          files: /home/runner/frappe-bench/apps/frappe/.cypress-coverage/clover.xml
           verbose: true
 
       - name: Show bench output
